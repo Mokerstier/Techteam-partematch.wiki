@@ -38,20 +38,31 @@ The application will be build and maintained by the **MVC** model:
 Model represents the shape of the data. Model objects main purpose is retrieving and storing data in a database. Data will be stored in an online database on MongoDB-Atlas
 
 _**our user model contains the following properties**_
-`_id: generated ObjectId stored as String,
-events: Object{ festival: [array with 1 or multiple strings],
+
+`_id: generated ObjectId stored as String,`
+
+`events: Object{ festival: [array with 1 or multiple strings],
 party: [array with 1 or multiple strings]
-},
-firstName: String,
-lastName: String,
-email: String,
-password: String hashed with Bcrypt,
-gender: String,
-dob: Date,
-bio: String,
-img: Object{ url: String,
-alt: String}
-prefs: Object{
+},`
+
+`firstName: String,`
+
+`lastName: String,`
+
+`email: String,`
+
+`password: String hashed with Bcrypt,`
+
+`gender: String,`
+
+`dob: Date,`
+
+`bio: String,`
+
+`img: Object{ url: String,
+alt: String},`
+
+`prefs: Object{
 pref: male || female || nopref,
 looking: love || friendship || nopref}`
 
