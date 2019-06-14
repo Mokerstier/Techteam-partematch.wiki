@@ -2,7 +2,7 @@
 For users to add an event to their profile, so that others can match to it, they need acces to a wide arrange of festivals. It would be best practice to get this data dynamically without us supervising every event that is possible for the user to add. So, for users to add every festival that they like, it needs to come from a centralized source.
 Therefore I researched several event API's to find the possibility where I could get festival data and make it addable to a profile.
 I found these 3 API's:
-[https://www.predicthq.com/events/local-events](PredictHQ)  
+[PredictHQ](https://www.predicthq.com/events/local-events)  
 [https://developer.ticketmaster.com](Ticketmaster API)  
 [https://api.eventful.com](Eventful API)  
 
