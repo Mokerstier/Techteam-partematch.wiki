@@ -34,3 +34,5 @@ _eslintrc.json_
         "no-tabs": ["error", { "allowIndentationTabs": true }],
         "quotes": ["error", "single"]
     }
+
+There is also added a `.eslintignore` to **exclude** the `node_modules` directory
