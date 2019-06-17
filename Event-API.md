@@ -9,12 +9,10 @@ I found these 3 API's:
 ## PredictHQ
 This API looked the most promising, since it's a paid world wide service wich advertises itself as a large player in the event API market. However after testing some searching with postman, I could in fact easily get results, although major festivals like Lowlands and Dekmantel were not available.
 
-## Ticketmaster
-Ticketmaster was my second hope, because I know they keep a large database of almost every event that happens. The Discovery API however only supports the USA market. I put in a request to get acces to the International discovery, but it's still pending
-
 ## Eventful
-This API was my last hope, and I was not surprised to find out it only offered 6 events in Amsterdam in the next 2/3 months
+This API was second guess, and I was not surprised to find out it only offered 6 events in Amsterdam in the next 2/3 months. This API was scrapped fairly quickly
 
-
-
+## Ticketmaster
+Ticketmaster was my second hope, because I know they keep a large database of almost every event that happens. The Discovery API however does not contain ALL events, it does contain the largest portion that I tested thusfar. I found out that setting the locale to * made a lot more events appear. I worked out this API in the end, although considering I needed to set the locale parameter, maybe predictHQ could've been really useful.
+The Ticketmaster API however, provides a wide arrange of images for every event, wich was the best way to prototype this function.
 
